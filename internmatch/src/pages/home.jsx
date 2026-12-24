@@ -1,12 +1,8 @@
-import { Link } from "react-router-dom";
-
 function Home() {
   return (
     <div>
-      <h1>InternMatch</h1>
-      <p>Welcome to InternMatch.</p>
-
-      <Link to="/login">Login</Link>
+      <h1>Welcome to InternMatch!</h1>
+      <p>Your Home page is working.</p>
     </div>
   );
 }

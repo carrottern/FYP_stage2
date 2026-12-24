@@ -1,21 +1,17 @@
 import { Outlet } from "react-router-dom";
 
 function Layout() {
-  return (
-    <div>
-      <header>
-        {"InternMatch"}
-      </header>
+    return (
+        <div>
+            <header>
+                <h2>InternMatch</h2>
+            </header>
 
-      <main>
-        <Outlet />
-      </main>
-
-      <footer>
-        {"copyright © 2027 InternMatch. All rights reserved."}
-      </footer>
-    </div>
-  );
+            <main>
+                <Outlet />
+            </main>
+        </div>
+    );
 }
 
 export default Layout;
