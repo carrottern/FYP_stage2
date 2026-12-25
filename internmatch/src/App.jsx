@@ -1,9 +1,9 @@
 import { Routes, Route } from "react-router-dom";
 
 import Layout from "./components/layout";
-import Home from "./pages/home";
-import Login from "./pages/login";
-import Register from "./pages/register_page";
+import Home from "./pages/authentication/home";
+import Login from "./pages/authentication/login";
+import Register from "./pages/authentication/register_page";
 
 function App() {
   return (

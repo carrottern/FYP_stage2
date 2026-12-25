@@ -1,0 +1,163 @@
+
+/* Main page */
+
+.landing-page {
+  min-height: 100vh;
+  background-color: #ffffff;
+  position: relative;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.landing-header {
+  padding: 25px 7%;
+  position: relative;
+  z-index: 2;
+}
+
+.landing-header h2 {
+  margin: 0;
+  font-size: 25px;
+  color: #292435;
+}
+
+.landing-header span {
+  color: #7550e8;
+}
+
+/* Main content */
+
+.landing-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 40px 20px 100px;
+  position: relative;
+  z-index: 2;
+}
+
+.landing-content h1 {
+  color: #292435;
+  font-size: 32px;
+  margin-bottom: 12px;
+}
+
+.landing-description {
+  color: #777181;
+  font-size: 15px;
+  line-height: 1.6;
+  max-width: 450px;
+  margin-bottom: 45px;
+}
+
+.landing-content h3 {
+  color: #292435;
+  font-size: 18px;
+  margin-bottom: 25px;
+}
+
+/* Role cards */
+
+.role-container {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 850px;
+}
+
+.role-card {
+  width: 210px;
+  min-height: 190px;
+  padding: 25px 15px;
+  background-color: #f8f5ff;
+  border: 1px solid #ded5f5;
+  border-radius: 12px;
+  text-decoration: none;
+  color: #292435;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+}
+
+.role-icon {
+  width: 75px;
+  height: 75px;
+  background-color: #ffffff;
+  border: 1px solid #e2d9f8;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 38px;
+  margin-bottom: 15px;
+}
+
+.role-card h4 {
+  font-size: 15px;
+  margin: 0 0 8px;
+}
+
+.role-card p {
+  color: #777181;
+  font-size: 12px;
+  margin: 0;
+  text-align: center;
+}
+
+/* Decorative shapes */
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  z-index: 1;
+}
+
+.shape-top {
+  width: 200px;
+  height: 100px;
+  background-color: #f2edff;
+  top: -55px;
+  left: 12%;
+}
+
+.shape-bottom {
+  width: 180px;
+  height: 100px;
+  background-color: #e7f0ff;
+  bottom: -55px;
+  right: -40px;
+}
+
+/* Mobile layout */
+
+@media (max-width: 650px) {
+  .landing-content {
+    padding-top: 30px;
+  }
+
+  .landing-content h1 {
+    font-size: 25px;
+  }
+
+  .role-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .role-card {
+    width: 100%;
+    max-width: 300px;
+    min-height: 150px;
+  }
+}
